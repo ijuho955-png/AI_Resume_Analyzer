@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+sqlalchemy
+pdfplumber
+python-multipart
+openai
+python-dotenv
+reportlab
+jinja2
